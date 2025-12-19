@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776283310036",
+    "project_id": "newsora-27fa6",
+    "storage_bucket": "newsora-27fa6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776283310036:android:8f3ab922fc6cc866233841",
+        "android_client_info": {
+          "package_name": "com.example.newsora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1q2cKNuceoY_H8Zkrmv_Ii6D0LL02Tuo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
