@@ -1,16 +1,64 @@
 # newsora
+NewsOra 🗞️
 
-A new Flutter project.
+A modern Flutter news application built using RSS feeds, focused on real-time global news, clean UI, and reliability.
+No paid APIs. No fake “live” claims. Just solid engineering.
 
-## Getting Started
+Features
+Core
 
-This project is a starting point for a Flutter application.
+🌍 Country-based news feeds (US, India, World)
 
-A few resources to get you started if this is your first Flutter project:
+🗂 Category-wise feeds (General, Technology, etc.)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🖼 Article images on feed
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Supports <media:thumbnail>
+
+Supports <media:content>
+
+📄 Article detail page with image, title, source, publish date
+
+🔄 Pull-to-refresh
+
+User & App State
+
+🔐 Email & password authentication (local – SharedPreferences)
+
+♻️ Persistent login (auto-login after app restart)
+
+🌗 Light / Dark theme toggle
+
+🔖 Bookmark articles
+
+📶 Offline reading (cached articles)
+
+Architecture
+
+Clean separation of:
+
+Models
+
+Services
+
+Providers
+
+UI
+
+RSS parsing with safe XML handling (no crashes on malformed feeds)
+
+Provider-based state management
+
+Tech Stack
+
+Flutter (Dart)
+
+Provider – state management
+
+http – RSS fetching
+
+xml / webfeed – RSS parsing
+
+shared_preferences – auth + theme persistence
+
+cached_network_image – efficient image loading
